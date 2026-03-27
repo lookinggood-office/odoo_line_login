@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="line_login_button" inherit_id="web.login" name="LINE Login Button">
+            <xpath expr="//div[hasclass('oe_login_buttons')]" position="after">
+                <div class="text-center mt-3">
+                    <p class="text-muted">Or log in securely with</p>
+                    <a href="/odoolinelogin/login" class="btn btn-block" style="background-color: #00B900; border-color: #00B900; color: white; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE" style="height: 20px; width: 20px;"/>
+                        Log in with LINE
+                    </a>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>
